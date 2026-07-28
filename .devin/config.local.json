@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(node)",
+      "Exec(npm install)",
+      "Exec(npm audit)",
+      "Exec(npm run)",
+      "Exec(curl)",
+      "Exec(ls)",
+      "Exec(rm)",
+      "Exec(wc)",
+      "Exec(grep)",
+      "Exec(sed)",
+      "Exec(file)",
+      "Exec(mkdir)",
+      "Exec(vercel)",
+      "Exec(gh auth)",
+      "Exec(cat)",
+      "Exec(git init)"
+    ]
+  }
+}
