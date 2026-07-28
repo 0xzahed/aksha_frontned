@@ -179,7 +179,7 @@ export default function AdminLoginPage() {
 
           <p className="text-center text-xs text-muted-foreground">
             Not an admin?{" "}
-            <a href="/shop" className="text-primary font-medium hover:underline">
+            <a href="/" className="text-primary font-medium hover:underline">
               Go to store
             </a>
           </p>

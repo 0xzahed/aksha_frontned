@@ -6,7 +6,7 @@ import { Home, ShoppingBag, Package, ShoppingCart, User } from "lucide-react";
 import { useCart } from "./cart-context";
 
 const items = [
-  { label: "Home", href: "/shop", icon: Home, match: "/shop" },
+  { label: "Home", href: "/", icon: Home, match: "/" },
   { label: "Shop", href: "/shop/products", icon: Package, match: "/shop/products" },
   { label: "Orders", href: "/shop/orders", icon: ShoppingBag, match: "/shop/orders" },
   { label: "Cart", href: "/shop/cart", icon: ShoppingCart, match: "/shop/cart", showBadge: true },
@@ -25,8 +25,8 @@ export function ShopBottomNav() {
       <div className="grid grid-cols-5 h-16">
         {items.map((item) => {
           const active =
-            item.match === "/shop"
-              ? pathname === "/shop"
+            item.match === "/"
+              ? pathname === "/"
               : pathname === item.match || pathname.startsWith(item.match + "/");
           return (
             <Link

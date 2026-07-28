@@ -1,5 +1,10 @@
-import { redirect } from "next/navigation";
+import { ShopShell } from "./shop/_shop-shell";
+import { ShopHome } from "./shop/_home";
 
 export default function Page() {
-  redirect("/shop");
+  return (
+    <ShopShell>
+      <ShopHome />
+    </ShopShell>
+  );
 }

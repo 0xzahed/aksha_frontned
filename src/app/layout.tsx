@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "../../styles.css";
+import { CartProvider } from "./shop/cart-context";
 
 export const metadata: Metadata = {
   title: "ShopStock",
@@ -13,7 +14,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <CartProvider>{children}</CartProvider>
+      </body>
     </html>
   );
 }

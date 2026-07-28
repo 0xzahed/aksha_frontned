@@ -17,7 +17,7 @@ export function StoreHeader() {
   const { count } = useCart();
   const pathname = usePathname();
   const navLinks = [
-    { label: "Home", href: "/shop" },
+    { label: "Home", href: "/" },
     { label: "Shop all", href: "/shop/products" },
     { label: "My orders", href: "/shop/orders" },
   ];
@@ -39,7 +39,7 @@ export function StoreHeader() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="h-18 py-3 flex items-center justify-between gap-4">
             {/* Logo */}
-            <Link href="/shop" className="flex items-center gap-2.5 shrink-0 group">
+            <Link href="/" className="flex items-center gap-2.5 shrink-0 group">
               <span className="relative h-10 w-10 rounded-xl bg-primary grid place-items-center shadow-sm">
                 <Gem className="h-5 w-5 text-primary" />
                 <span className="absolute -inset-px rounded-xl ring-1 ring-ring" />
