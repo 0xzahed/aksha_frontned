@@ -77,7 +77,7 @@ export function HeroSlider() {
 
   return (
     <div
-      className="relative rounded-3xl overflow-hidden h-[340px] sm:h-[400px] lg:h-[440px]"
+      className="relative rounded-3xl overflow-hidden h-[420px] sm:h-[400px] lg:h-[440px]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >
@@ -92,20 +92,20 @@ export function HeroSlider() {
             ].join(" ")}
           >
             <div className={`h-full w-full bg-gradient-to-br ${s.gradient} flex items-center`}>
-              <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 w-full grid grid-cols-1 lg:grid-cols-[1fr_320px] items-center gap-6">
+              <div className="max-w-7xl mx-auto px-5 sm:px-10 lg:px-16 w-full grid grid-cols-1 lg:grid-cols-[1fr_320px] items-center gap-6">
                 <div className="text-primary-foreground max-w-lg">
-                  <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] bg-primary text-primary-foreground rounded-full px-3 py-1 mb-4">
+                  <span className="inline-block text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] bg-primary text-primary-foreground rounded-full px-3 py-1 mb-3 sm:mb-4">
                     {s.badge}
                   </span>
-                  <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight leading-tight">
+                  <h2 className="text-xl sm:text-3xl lg:text-4xl font-bold tracking-tight leading-tight">
                     {s.title}
                   </h2>
-                  <p className="text-sm sm:text-base opacity-90 mt-3 max-w-md">
+                  <p className="text-xs sm:text-base opacity-90 mt-2 sm:mt-3 max-w-md line-clamp-3 sm:line-clamp-none">
                     {s.subtitle}
                   </p>
                   <Link
                     href={s.href}
-                    className="mt-6 inline-flex items-center gap-2 h-11 px-6 rounded-full bg-card text-primary font-semibold text-sm hover:bg-primary transition-colors"
+                    className="mt-4 sm:mt-6 inline-flex items-center gap-2 h-10 sm:h-11 px-5 sm:px-6 rounded-full bg-card text-primary font-semibold text-xs sm:text-sm hover:bg-primary transition-colors"
                   >
                     {s.cta}
                     <ArrowRight className="h-4 w-4" />
@@ -141,20 +141,20 @@ export function HeroSlider() {
       <button
         onClick={prev}
         aria-label="Previous slide"
-        className="absolute left-3 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full bg-white/20 hover:bg-white/30 backdrop-blur grid place-items-center text-white transition-colors z-10"
+        className="absolute left-2 sm:left-3 top-1/2 -translate-y-1/2 h-9 w-9 sm:h-10 sm:w-10 rounded-full bg-white/20 hover:bg-white/30 backdrop-blur grid place-items-center text-white transition-colors z-10"
       >
         <ChevronLeft className="h-5 w-5" />
       </button>
       <button
         onClick={next}
         aria-label="Next slide"
-        className="absolute right-3 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full bg-white/20 hover:bg-white/30 backdrop-blur grid place-items-center text-white transition-colors z-10"
+        className="absolute right-2 sm:right-3 top-1/2 -translate-y-1/2 h-9 w-9 sm:h-10 sm:w-10 rounded-full bg-white/20 hover:bg-white/30 backdrop-blur grid place-items-center text-white transition-colors z-10"
       >
         <ChevronRight className="h-5 w-5" />
       </button>
 
       {/* Dots */}
-      <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex items-center gap-2 z-10">
+      <div className="absolute bottom-3 sm:bottom-4 left-1/2 -translate-x-1/2 flex items-center gap-2 z-10">
         {slides.map((s, i) => (
           <button
             key={s.id}
@@ -162,7 +162,7 @@ export function HeroSlider() {
             aria-label={`Go to slide ${i + 1}`}
             className={[
               "h-2 rounded-full transition-all",
-              i === current ? "w-7 bg-white" : "w-2 bg-white/50 hover:bg-white/80",
+              i === current ? "w-6 sm:w-7 bg-white" : "w-2 bg-white/50 hover:bg-white/80",
             ].join(" ")}
           />
         ))}
